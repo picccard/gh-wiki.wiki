@@ -8,6 +8,6 @@
 [Security Maturity analysis](security-maturity-analysis)
 
 
-## subpage links not working
+## subpage links works, but points to raw.githubusercontent.com
 - [Workshops](design/workshops.md)
 - [Implementation planning](design/implementation-planning.md)
