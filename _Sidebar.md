@@ -1,4 +1,4 @@
 # Wiki Navigation
 
 - [Home](./Home)
-- [pageinfolder](foldername/Page-In-Folder.md)
+- [pageinfolder](Page-In-Folder.md)
