@@ -4,14 +4,10 @@
 ## will add link here:
 [custom text here](Page-In-Folder)
 
+## more subpage links
+[Security Maturity analysis](security-maturity-analysis)
 
 
-## Part 1 - ACE - Assessment
-[Security Maturity analysis](security-maturity-analysis) 
-- Cybersecurity Assessment – Questionnaire 
-- Automated assessments tool execution (snapshot of azure state)  (AzGovViz)
-
-
-## Part 2 - ACE - Design
+## subpage links not working
 - [Workshops](design/workshops.md)
 - [Implementation planning](design/implementation-planning.md)
